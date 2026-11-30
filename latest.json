@@ -1,15 +1,16 @@
 {
-  "versionCode": 63,
-  "versionName": "1.0.63",
+  "versionCode": 78,
+  "versionName": "1.0.78",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
-  "sizeBytes": 10737016,
-  "sha256": "90d0c0fed1266a3e0b52649f133b538915fee1a2966835496417718c363bf624",
+  "sizeBytes": 10868088,
+  "sha256": "f4e1df0bd31dc2e8f27cd1650c25e4415fce51a11a76d52be1815747cb76c27d",
   "notes": [
-    "New app icon: a spell book with golden magic rising into a crescent moon",
-    "Choose your books folder even when Android's folder picker shows nothing",
-    "A backup of your library is saved before every update",
-    "Home offers to bring your library back from a backup"
+    "New Read list tab: keep books you want to read, search any book, see its cover and summary",
+    "Books you start are added to the Read list on their own",
+    "Delete a finished book's files from your phone (it stays on your Read list)",
+    "Find fan art and Watch a review for any book",
+    "Nothing scrolls behind the bottom bar or the player any more"
   ],
-  "commit": "a911277c979fe900843005bdb20f26b51566fc77",
-  "releasedAt": "2026-11-30T18:06:18+00:00"
+  "commit": "4a5c29a96dff948b72e5c9c33e30723f827bfed8",
+  "releasedAt": "2026-11-30T22:55:22+00:00"
 }
