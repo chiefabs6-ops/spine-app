@@ -1,12 +1,14 @@
 {
-  "versionCode": 53,
-  "versionName": "1.0.53",
+  "versionCode": 54,
+  "versionName": "1.0.54",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
-  "sizeBytes": 10557444,
-  "sha256": "8ae035de5942defbe8bc06116874b823a1afbce954cc267d59db53fb6694492d",
+  "sizeBytes": 10590324,
+  "sha256": "adc7b6034a1fcf9d74b87e2a875555031ee73e995a7406d571a07ca1e11b31fc",
   "notes": [
-    "Settings can now be opened from every tab"
+    "Choose your books folder even when Android's folder picker shows nothing",
+    "A backup of your library is saved before every update",
+    "Home offers to bring your library back from a backup"
   ],
-  "commit": "d510b243876584a4d6cab49afdc7443d2da6d2fc",
-  "releasedAt": "2026-11-30T16:31:20+00:00"
+  "commit": "dbc0e64fedb70b28215c5b35cfc3ab31a5be465f",
+  "releasedAt": "2026-11-30T17:03:15+00:00"
 }
