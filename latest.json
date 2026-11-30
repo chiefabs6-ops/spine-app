@@ -1,13 +1,12 @@
 {
-  "versionCode": 52,
-  "versionName": "1.0.52",
+  "versionCode": 53,
+  "versionName": "1.0.53",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
   "sizeBytes": 10557444,
-  "sha256": "15fd34a732244612e749058b6acec93e8330c31943978aacfaedf4a84fc493ae",
+  "sha256": "8ae035de5942defbe8bc06116874b823a1afbce954cc267d59db53fb6694492d",
   "notes": [
-    "Battery helper: one tap to let Spine run unrestricted",
-    "Updates show up straight away after a release"
+    "Settings can now be opened from every tab"
   ],
-  "commit": "a16d194912395e6b479c8d445f2c4c9d94f323e5",
-  "releasedAt": "2026-11-30T16:06:54+00:00"
+  "commit": "d510b243876584a4d6cab49afdc7443d2da6d2fc",
+  "releasedAt": "2026-11-30T16:31:20+00:00"
 }
