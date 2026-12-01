@@ -1,16 +1,16 @@
 {
-  "versionCode": 78,
-  "versionName": "1.0.78",
+  "versionCode": 107,
+  "versionName": "1.0.107",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
-  "sizeBytes": 10868088,
-  "sha256": "f4e1df0bd31dc2e8f27cd1650c25e4415fce51a11a76d52be1815747cb76c27d",
+  "sizeBytes": 11081084,
+  "sha256": "3db39ca57290a5daf54a6e772a31e88a4bab502d0ef57f72207e9ca0615184d3",
   "notes": [
-    "New Read list tab: keep books you want to read, search any book, see its cover and summary",
-    "Books you start are added to the Read list on their own",
-    "Delete a finished book's files from your phone (it stays on your Read list)",
-    "Find fan art and Watch a review for any book",
-    "Nothing scrolls behind the bottom bar or the player any more"
+    "New: Recap a book you've finished, read aloud before you start the next one in the series (uses your own free Gemini key: Settings \u2192 AI)",
+    "Settings \u2192 AI: pick the recap voice, hear samples, and delete saved recaps to free space",
+    "Read list: series in reading order, with novellas and short stories in their place (free Hardcover key: Settings \u2192 Read list)",
+    "Read list: books from one series fold into a single card, and you can add a whole series to Want to read in one tap",
+    "Searching no longer adds books by accident: pick a status on the book's page"
   ],
-  "commit": "4a5c29a96dff948b72e5c9c33e30723f827bfed8",
-  "releasedAt": "2026-11-30T22:55:22+00:00"
+  "commit": "a13a7a726b2645aec0d2a908ec15f3ceed4df8f2",
+  "releasedAt": "2026-12-01T21:46:07+00:00"
 }
