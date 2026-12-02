@@ -1,16 +1,16 @@
 {
-  "versionCode": 107,
-  "versionName": "1.0.107",
+  "versionCode": 126,
+  "versionName": "1.0.126",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
-  "sizeBytes": 11081084,
-  "sha256": "3db39ca57290a5daf54a6e772a31e88a4bab502d0ef57f72207e9ca0615184d3",
+  "sizeBytes": 11228540,
+  "sha256": "d550e26cb1464384100dba36986fc60e7f0fb8ec1e928db9a1050185d60dcece",
   "notes": [
-    "New: Recap a book you've finished, read aloud before you start the next one in the series (uses your own free Gemini key: Settings \u2192 AI)",
-    "Settings \u2192 AI: pick the recap voice, hear samples, and delete saved recaps to free space",
-    "Read list: series in reading order, with novellas and short stories in their place (free Hardcover key: Settings \u2192 Read list)",
-    "Read list: books from one series fold into a single card, and you can add a whole series to Want to read in one tap",
-    "Searching no longer adds books by accident: pick a status on the book's page"
+    "New: \"What's it about?\" on book pages: a spoiler-free synopsis, read aloud",
+    "New: Characters: who's who in a book (only who you've met if you're partway through)",
+    "New: Ask: questions about a book you've finished",
+    "New: For you on the Read list: book suggestions based on what you finished and dropped",
+    "These use your own Gemini key (Settings \u2192 AI); when Gemini is busy they fall back to Flash-Lite"
   ],
-  "commit": "a13a7a726b2645aec0d2a908ec15f3ceed4df8f2",
-  "releasedAt": "2026-12-01T21:46:07+00:00"
+  "commit": "3c30f49f900d240324b6546e0dd68fa4132968cd",
+  "releasedAt": "2026-12-02T23:51:49+00:00"
 }
