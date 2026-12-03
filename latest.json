@@ -1,16 +1,17 @@
 {
-  "versionCode": 126,
-  "versionName": "1.0.126",
+  "versionCode": 133,
+  "versionName": "1.0.133",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
-  "sizeBytes": 11228540,
-  "sha256": "d550e26cb1464384100dba36986fc60e7f0fb8ec1e928db9a1050185d60dcece",
+  "sizeBytes": 11244924,
+  "sha256": "ccdd799a3abfceb41e142ecadb11f6895a567d4009cdc57a99c760234b6ac71a",
   "notes": [
-    "New: \"What's it about?\" on book pages: a spoiler-free synopsis, read aloud",
-    "New: Characters: who's who in a book (only who you've met if you're partway through)",
-    "New: Ask: questions about a book you've finished",
-    "New: For you on the Read list: book suggestions based on what you finished and dropped",
-    "These use your own Gemini key (Settings \u2192 AI); when Gemini is busy they fall back to Flash-Lite"
+    "Fixed: speed + / \u2212 no longer sticks at 1.05\u00d7",
+    "Fixed: picking a chapter or bookmark while paused plays from there, not a few seconds before",
+    "Fixed: after a phone call the book goes back a little before carrying on; no double rewind after the sleep timer",
+    "Fixed: book page updates straight after an edit; Edit book asks before throwing away your typing",
+    "Fixed: 'Erikson, Steven' style authors show as one author; batch numbering follows the order you tapped",
+    "Also: AI synopsis, characters, Ask and For you (with your own Gemini key)"
   ],
-  "commit": "3c30f49f900d240324b6546e0dd68fa4132968cd",
-  "releasedAt": "2026-12-02T23:51:49+00:00"
+  "commit": "38d8e419f7b8d72c1f7957d9a8269bcf0313080b",
+  "releasedAt": "2026-12-03T00:17:37+00:00"
 }
