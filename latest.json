@@ -1,17 +1,15 @@
 {
-  "versionCode": 133,
-  "versionName": "1.0.133",
+  "versionCode": 138,
+  "versionName": "1.0.138",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
   "sizeBytes": 11244924,
-  "sha256": "ccdd799a3abfceb41e142ecadb11f6895a567d4009cdc57a99c760234b6ac71a",
+  "sha256": "6ccafc681ccfb60865f4f828d26551d6eb462f5285e549d5aa982544bae6a2d5",
   "notes": [
-    "Fixed: speed + / \u2212 no longer sticks at 1.05\u00d7",
-    "Fixed: picking a chapter or bookmark while paused plays from there, not a few seconds before",
-    "Fixed: after a phone call the book goes back a little before carrying on; no double rewind after the sleep timer",
-    "Fixed: book page updates straight after an edit; Edit book asks before throwing away your typing",
-    "Fixed: 'Erikson, Steven' style authors show as one author; batch numbering follows the order you tapped",
-    "Also: AI synopsis, characters, Ask and For you (with your own Gemini key)"
+    "New: lock screen, notification and car display have back, forward and a Bookmark button, and show the chapter",
+    "New: steering-wheel and earbud next/previous skip back/forward (Settings \u2192 Headphones & car to switch to chapters)",
+    "New: big Bookmark button on the driving layout",
+    "New: sleep timer 5, 10 and 90 min, end of 2 or 3 chapters, and fade length 10/30/60 s"
   ],
-  "commit": "38d8e419f7b8d72c1f7957d9a8269bcf0313080b",
-  "releasedAt": "2026-12-03T00:17:37+00:00"
+  "commit": "f3fa3196c2f1d139a1ec8c331f60649f36f65b4e",
+  "releasedAt": "2026-12-03T00:28:33+00:00"
 }
