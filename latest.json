@@ -1,15 +1,16 @@
 {
-  "versionCode": 138,
-  "versionName": "1.0.138",
+  "versionCode": 144,
+  "versionName": "1.0.144",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
-  "sizeBytes": 11244924,
-  "sha256": "6ccafc681ccfb60865f4f828d26551d6eb462f5285e549d5aa982544bae6a2d5",
+  "sizeBytes": 11277692,
+  "sha256": "91ce21766cc98707c8bd202676749baa57bf77a8cebb1c2d78aa1a148c60201a",
   "notes": [
-    "New: lock screen, notification and car display have back, forward and a Bookmark button, and show the chapter",
-    "New: steering-wheel and earbud next/previous skip back/forward (Settings \u2192 Headphones & car to switch to chapters)",
-    "New: big Bookmark button on the driving layout",
-    "New: sleep timer 5, 10 and 90 min, end of 2 or 3 chapters, and fade length 10/30/60 s"
+    "Library: search on every tab, six sorts that are remembered, and the Series tab sorted by what you listened to last with status chips",
+    "Book page: author and series open their pages; a finished book shows the next one in the series",
+    "Books whose files are missing show dimmed, with Rescan, Choose folder and Remove on the book page",
+    "Select several books to mark them finished or delete them from your phone; Select all",
+    "Home: play button on In progress books; tapping the big cover opens the book"
   ],
-  "commit": "f3fa3196c2f1d139a1ec8c331f60649f36f65b4e",
-  "releasedAt": "2026-12-03T00:28:33+00:00"
+  "commit": "491420744d28ffd1b7029c2e86330691f4e5eb9f",
+  "releasedAt": "2026-12-03T00:50:44+00:00"
 }
