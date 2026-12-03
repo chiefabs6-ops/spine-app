@@ -1,16 +1,17 @@
 {
-  "versionCode": 144,
-  "versionName": "1.0.144",
+  "versionCode": 150,
+  "versionName": "1.0.150",
   "url": "https://github.com/chiefabs6-ops/spine-app/raw/main/spine.apk",
-  "sizeBytes": 11277692,
-  "sha256": "91ce21766cc98707c8bd202676749baa57bf77a8cebb1c2d78aa1a148c60201a",
+  "sizeBytes": 11310460,
+  "sha256": "d9d883f3dfc08d28a5310f9bf660e3b39d214b759b79fe1bee4b2e6d4bbfd545",
   "notes": [
-    "Library: search on every tab, six sorts that are remembered, and the Series tab sorted by what you listened to last with status chips",
-    "Book page: author and series open their pages; a finished book shows the next one in the series",
-    "Books whose files are missing show dimmed, with Rescan, Choose folder and Remove on the book page",
-    "Select several books to mark them finished or delete them from your phone; Select all",
-    "Home: play button on In progress books; tapping the big cover opens the book"
+    "AI: says when Gemini is busy and what it's trying, with a Stop button",
+    "Copy and share synopses, character lists, recaps and Ask answers",
+    "Texts written by Gemini's lighter model offer Rewrite with the better model",
+    "Read list: search your own list offline, four sorts, change a status from its row",
+    "Privacy page says what Spine sends; Delete all data also removes pre-update safety copies",
+    "Backups: a failed weekly backup says so with a fix, more settings are saved, and the read list restores even with no library matches"
   ],
-  "commit": "491420744d28ffd1b7029c2e86330691f4e5eb9f",
-  "releasedAt": "2026-12-03T00:50:44+00:00"
+  "commit": "6a51a23c845d0dc63b3ea7578d563f7849ff6d85",
+  "releasedAt": "2026-12-03T01:10:58+00:00"
 }
